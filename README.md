@@ -224,6 +224,6 @@ This project is intended for educational and learning purposes.
 
 ## 👨‍💻 Author
 
-**Tushar Sharma**
+**Ronak**
 
-BCA Student | AI & Machine Learning Enthusiast
+BCA Student 
